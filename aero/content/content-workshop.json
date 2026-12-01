@@ -3,7 +3,7 @@
   "fields": {
     "slug": "content-workshop",
     "content": "content-workshop-event",
-    "title": "Content Workshop",
+    "title": "Content Workshop TEST",
     "description": "A hands-on session about building pages with reusable content. TEST",
     "noIndex": false,
     "noFollow": false,
